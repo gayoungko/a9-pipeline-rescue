@@ -17,7 +17,7 @@ on:
   workflow_dispatch:          # the "Run workflow" button, for re-running a deploy on purpose
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: read
   id-token: write
 
